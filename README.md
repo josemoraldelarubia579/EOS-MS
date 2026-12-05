@@ -39,6 +39,6 @@ Comprensibilidad1.sav
 Comprensibilidad2.sav
 
 Citación del artículo: 
-Moral-de la Rubia, J. (2026). Desarrollo, Validación de Contenido y Comprensibilidad/Claridad de la Escala de Orientación Sexual hacia Mismo Sexo. Sometido a evaluación a la revista Lince de ciencias sociales, humanidades y tecnología.
+Moral-de la Rubia, J. (2026). Desarrollo, Validación de Contenido y Comprensibilidad/Claridad de la Escala de Orientación Sexual hacia Mismo Sexo. Sometido a evaluación en la revista Lince de ciencias sociales, humanidades y tecnología.
 
 
